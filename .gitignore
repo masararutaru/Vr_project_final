@@ -1,0 +1,36 @@
+# --- 基本的なUnity用無視リスト ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# --- IDE(エディタ)用 ---
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# --- OS用 ---
+.DS_Store
+Thumbs.db
+
+# --- ★今回追加：ビルド生成物や一時ファイル ---
+# Androidのビルドファイル
+*.apk
+*.aab
+*.unitypackage
+
+# IL2CPPやBurstのビルド中間ファイル（絶対に不要）
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Gradleやその他の一時フォルダ
+.utmp/
+.gradle/
